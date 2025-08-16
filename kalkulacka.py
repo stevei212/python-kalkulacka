@@ -37,9 +37,9 @@ def multiply(a, b):
 
 # TODO: Implementujte funkci dělení
 def divide(a, b):
-    # if b == 0:
-    #     return "Nelze dělit nulou!"
-    # return a / b
+     if b == 0:
+         return "Nelze dělit nulou!"
+     return a / b
     pass
 
 
@@ -48,4 +48,4 @@ if __name__ == "__main__":
     print("Součet:", add(a, b))
     print("Rozdíl:", subtract(a, b))
     print("Součin:", multiply(a, b))
-    # print("Podíl:", divide(a, b))
+    print("Podíl:", divide(a, b))
