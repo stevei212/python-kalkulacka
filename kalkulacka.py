@@ -24,7 +24,7 @@ def get_values():
     return a, b
 
 def add(a, b):
-    return a + b + c
+    return a + b + d
 
 def subtract(a, b):
     return a - b
