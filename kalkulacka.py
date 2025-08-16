@@ -32,7 +32,7 @@ def subtract(a, b):
 
 # TODO: Implementujte funkci násobení
 def multiply(a, b):
-    # return a * b
+     return a * b
     pass
 
 # TODO: Implementujte funkci dělení
@@ -47,5 +47,5 @@ if __name__ == "__main__":
     a, b = get_values()
     print("Součet:", add(a, b))
     print("Rozdíl:", subtract(a, b))
-    # print("Součin:", multiply(a, b))
+    print("Součin:", multiply(a, b))
     # print("Podíl:", divide(a, b))
